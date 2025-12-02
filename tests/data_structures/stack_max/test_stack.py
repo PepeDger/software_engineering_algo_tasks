@@ -1,4 +1,4 @@
-# tests/data_structures/stack_max/test_solution.py
+import pytest
 from tasks.data_structures.stack_max.solution import StackMax
 
 
@@ -41,7 +41,7 @@ def test_strictly_increasing():
     stack = StackMax()
     for x in [1, 2, 3, 4, 5]:
         stack.push(x)
-        assert stack.get_max() == x  # максимум всегда на вершине
+        assert stack.get_max() == x  
 
 
 def test_strictly_decreasing():
@@ -76,7 +76,7 @@ def test_duplicate_maximums():
     assert stack.get_max() == 7
 
     stack.pop()  # 7
-    assert stack.get_max() == 7  # остался первый 7
+    assert stack.get_max() == 7 
 
 
 def test_large_number_of_operations():
@@ -84,11 +84,11 @@ def test_large_number_of_operations():
     stack = StackMax()
     n = 10000
     for i in range(n):
-        stack.push(i % 100)  # значения от 0 до 99
+        stack.push(i % 100)  
 
     assert stack.get_max() == 99
 
     for i in range(n // 2):
         stack.pop()
 
-    assert stack.get_max() == 99  # максимум всё ещё должен быть доступен
+    assert stack.get_max() == 99  

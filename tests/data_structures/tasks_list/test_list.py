@@ -70,14 +70,14 @@ def test_solution_does_not_modify_structure() -> None:
     b = Node("safe", a)
     c = Node("head", b)
 
-    # запоминаем оригинальные ссылки
+
     original_b_next = b.next_item
     original_c_next = c.next_item
 
     with StringIO() as f, redirect_stdout(f):
         solution(c)
 
-    # структура осталась нетронутой
+
     assert b.next_item is original_b_next
     assert c.next_item is original_c_next
-    assert a.next_item is None  # у хвостового узла next_item должен оставаться None
+    assert a.next_item is None  

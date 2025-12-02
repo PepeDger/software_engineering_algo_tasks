@@ -21,7 +21,6 @@ def solution(node: DoubleConnectedNode) -> DoubleConnectedNode:
     while current is not None:
         next_node = current.next
 
-        # Меняем стрелки: next → назад, prev → вперёд
         current.next = prev_node
         current.prev = next_node
 

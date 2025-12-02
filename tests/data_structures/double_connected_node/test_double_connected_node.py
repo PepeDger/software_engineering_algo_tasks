@@ -1,4 +1,6 @@
+import pytest
 from tasks.data_structures.double_connected_node.solution import solution, DoubleConnectedNode
+
 
 
 def test_single_node() -> None:

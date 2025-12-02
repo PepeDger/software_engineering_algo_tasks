@@ -1,3 +1,4 @@
+import pytest
 from tasks.recursion.binary_search.solution import binary_search
 
 def test_empty_array():
